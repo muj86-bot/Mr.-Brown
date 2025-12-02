@@ -1,0 +1,5 @@
+{
+  "name": "Mr. Brown",
+  "description": "A local multiplayer social deduction game where players must identify Mr. White, the undercover agent who doesn't know the secret word.",
+  "requestFramePermissions": []
+}
